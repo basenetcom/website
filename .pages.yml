@@ -37,8 +37,10 @@ content:
     filename: "{primary}.md"
     view:
       primary: title
-      sort: date
-      order: desc
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
         label: Title
@@ -106,8 +108,10 @@ content:
     filename: "{primary}.md"
     view:
       primary: title
-      sort: order
-      order: asc
+      sort: [order, title]
+      default:
+        sort: order
+        order: asc
     fields:
       - name: title
         label: Category name
@@ -128,8 +132,10 @@ content:
     filename: "{primary}.md"
     view:
       primary: name
-      sort: order
-      order: asc
+      sort: [order, name]
+      default:
+        sort: order
+        order: asc
     fields:
       - name: name
         label: Full name
@@ -190,8 +196,10 @@ content:
     filename: "{primary}.md"
     view:
       primary: title
-      sort: order
-      order: asc
+      sort: [order, title]
+      default:
+        sort: order
+        order: asc
     fields:
       - name: title
         label: Tab name
@@ -220,8 +228,10 @@ content:
     filename: "{primary}.md"
     view:
       primary: title
-      sort: order
-      order: asc
+      sort: [order, title]
+      default:
+        sort: order
+        order: asc
     fields:
       - name: title
         label: Programme name
