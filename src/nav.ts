@@ -13,9 +13,7 @@ export const NAV_LINKS: NavItem[] = [
     label: 'Staff',
     href: '/staff',
     children: [
-      { label: 'LMS', href: '/staff/lms' },
-      { label: 'HRMS', href: '/staff/hrms' },
-      { label: 'E-Car', href: '/staff/e-car' },
+      { label: 'BasenetEMS', href: 'https://basenetems.com/login' },
       { label: 'Webmail', href: 'https://webmail.basenet.com.my' },
       { label: 'Cloud Data', href: 'https://basenettech.store.my/login' },
       { label: 'Staff Directory', href: '/staff' },
